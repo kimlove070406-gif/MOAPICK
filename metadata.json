@@ -1,0 +1,6 @@
+{
+  "name": "MOAPICK",
+  "description": "취향·지역·트렌드 기반 소셜 공동구매 플랫폼 모아픽(MOAPICK) - 혼자 사기엔 부담스럽고, 같이 사면 더 좋으니까.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
